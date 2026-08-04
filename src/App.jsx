@@ -4,6 +4,12 @@ import Dashboard from "./pages/dashboard/dashboard.jsx";
 import Configuracoes from "./pages/configuracoes/configuracoes.jsx";
 import CadastroProdutos from "./pages/area-cadastros/produtos/cad-produtos.jsx";
 import CadastroClientes from "./pages/area-cadastros/clientes/cad-clientes.jsx";
+import MovContratos from "./pages/area-movimentacoes/contratos/mov-contratos.jsx";
+import MovDevolucao from "./pages/area-movimentacoes/devolucao/mov-devolucao.jsx";
+import MovFinanceiro from "./pages/area-movimentacoes/financeiro/mov-financeiro.jsx";
+import RelClientes from "./pages/area-relatorios/clientes/rel-clientes.jsx";
+import RelFinanceiro from "./pages/area-relatorios/financeiro/rel-financeiros.jsx";
+import RelProdutos from "./pages/area-relatorios/produtos/rel-produtos.jsx";
 
 // Componentes temporários para o sistema não quebrar com os links novos
 const Provisorio = ({ nome }) => (
@@ -27,13 +33,13 @@ export default function App() {
             <Route path="/cad-produtos" element={<CadastroProdutos nome="cad-Produtos" />} />
             <Route path="/cad-clientes" element={<CadastroClientes nome="cad-Clientes" />} />
 
-            <Route path="/mov-contratos" element={<Provisorio nome="mov-Contratos" />} />
-            <Route path="/mov-devolucao" element={<Provisorio nome="mov-Devoluções" />} />
-            <Route path="/mov-financeiro" element={<Provisorio nome="mov-Financeiro" />} />
+            <Route path="/mov-contratos" element={<MovContratos nome="mov-Contratos" />} />
+            <Route path="/mov-devolucao" element={<MovDevolucao nome="mov-Devoluções" />} />
+            <Route path="/mov-financeiro" element={<MovFinanceiro nome="mov-Financeiro" />} />
 
-            <Route path="/rel-financeiros" element={<Provisorio nome="rel-Financeiros" />} />
-            <Route path="/rel-produtos" element={<Provisorio nome="rel-Produtos" />} />
-            <Route path="/rel-clientes" element={<Provisorio nome="rel-Clientes" />} />
+            <Route path="/rel-financeiros" element={<RelFinanceiro nome="rel-Financeiros" />} />
+            <Route path="/rel-produtos" element={<RelProdutos nome="rel-Produtos" />} />
+            <Route path="/rel-clientes" element={<RelClientes nome="rel-Clientes" />} />
 
             <Route path="/configuracoes" element={<Configuracoes nome="Configurações" />} />
           </Routes>
