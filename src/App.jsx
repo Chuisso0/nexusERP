@@ -10,7 +10,7 @@ import MovFinanceiro from "./pages/area-movimentacoes/financeiro/mov-financeiro.
 import RelClientes from "./pages/area-relatorios/clientes/rel-clientes.jsx";
 import RelFinanceiro from "./pages/area-relatorios/financeiro/rel-financeiros.jsx";
 import RelProdutos from "./pages/area-relatorios/produtos/rel-produtos.jsx";
-
+import NovaLocacao from "./pages/novalocacao/novalocacao.jsx";
 // Componentes temporários para o sistema não quebrar com os links novos
 const Provisorio = ({ nome }) => (
   <h1 className="text-2xl font-bold text-white">Tela de {nome} (Em construção...) 🚧</h1>
@@ -28,7 +28,7 @@ export default function App() {
         <main className="flex-1 p-8 overflow-y-auto">
           <Routes>
             <Route path="/" element={<Dashboard nome="Dashboard" />} />
-            <Route path="/nova-locacao" element={<Provisorio nome="Nova Locação" />} />
+            <Route path="/nova-locacao" element={<NovaLocacao />} />
 
             <Route path="/cad-produtos" element={<CadastroProdutos nome="cad-Produtos" />} />
             <Route path="/cad-clientes" element={<CadastroClientes nome="cad-Clientes" />} />
@@ -49,3 +49,4 @@ export default function App() {
     </BrowserRouter>
   );
 }
+
